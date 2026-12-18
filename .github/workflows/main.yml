@@ -27,6 +27,7 @@ jobs:
         with:
           startupProject: ${{ env.startupProject }}
           artifactId: ${{ env.artifactId }}
+          dotnetVersion: '11.0.x'
 
       - name: Publish Nuget Package
         if: github.ref_name == 'develop' || github.ref_name == 'main'
@@ -36,6 +37,7 @@ jobs:
           githubPublishPackageToken: ${{ secrets.GITHUB_TOKEN }}
           skipDotNetSetup: true
           skipCheckout: true
+          dotnetVersion: '11.0.x'
 
   ## TODO: Add a test job here
   # test:
@@ -58,3 +60,4 @@ jobs:
           dockerFilePath: ${{ env.dockerFilePath }}
           artifactId: ${{ env.artifactId }}         
           githubPublishImageToken: ${{ secrets.GITHUB_TOKEN }}
+          dotnetVersion: '11.0.x'

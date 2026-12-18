@@ -4,7 +4,8 @@
     "http": {
       "commandName": "Project",
       "environmentVariables": {
-        "ASPNETCORE_ENVIRONMENT": "dev"
+        "ASPNETCORE_ENVIRONMENT": "dev",
+        "SQLDB_SERVER": "192.168.1.73,1433"
       }
     }
   }
